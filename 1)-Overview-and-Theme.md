@@ -2,7 +2,7 @@
 * A Quake deathmatch map for 2-4 players. The theme is an underground ice military/science base.
 ### Theme
 * The first step of the process was to create a theme for the map. This was to ensure there is an overall feel for the map while in play. I ended up deciding on something based on ice and since in Quake you start off in a base then I thought some type of base would be interesting to include in the level. That's how a military base underneath the ice in Antarctica came about.
-### Inspirations
+### WAD Inspirations
 * https://www.quaddicted.com/files/wads/
 * * alice_tex.rar
 * * bigblue.zip
