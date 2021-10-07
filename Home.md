@@ -8,6 +8,7 @@
 * * * alice_tex.rar
 * * * bigblue.zip
 * * * 2kell_wads.zip
+* * ![Inspired Texture](https://github.com/dcarrera10/QuakeDeathmatchMap/blob/main/alice_tex.rar_alice.wad%20(2).jpg)
 * * ![Inspired Texture](https://www.quaddicted.com/files/wads/bigblue.zip_blue.wad.jpg)
 * The goal of this level is to be able to freely run around in search of other players to kill since it's meant to be a deathmatch. The close quarters of the level will encourage combat for two to four players. With the theme, it is meant to make the player feel isolated under the ice in the middle of nowhere. The level is going to include vertically along with nonlinear pathways so that the player can feel like there is no right direction to go, which promotes exploration within the map. There will be tight looping paths to run into players alongside open areas for an all-out battle. I want the player to be always on the move and anticipating the other player’s next step instead of camping or aiming carefully.
 * ![Top Down Level Design](https://github.com/dcarrera10/QuakeDeathmatchMap/blob/main/topDownLevelDesign.jpg)
