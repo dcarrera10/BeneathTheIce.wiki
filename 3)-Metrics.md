@@ -1,4 +1,5 @@
 * Minimum path width - no paths narrower than this
+* * 128 Quake Units
 * Half cover height - player can shoot over this)
 * Full cover height - fully blocks player
 * Easy jump height - easy jumps up will be this height. 
