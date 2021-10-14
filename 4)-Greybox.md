@@ -10,4 +10,4 @@ I've greyboxed my level design based on the 2D map shown on the 2D map page. Her
 
 ## Final Video
 
-[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=https://youtu.be/e6JzsQ7f9Zk)](https://youtu.be/e6JzsQ7f9Zk)
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=e6JzsQ7f9Zk)](https://youtu.be/e6JzsQ7f9Zk)
