@@ -1,0 +1,1 @@
+A playtest took place for the greybox edition of my level. There were four of us playing, so only three opinions counted. We played for around 10 minutes and afterward the playtesters were given a survey to help evaluate their experience in my level and what could be changed.
