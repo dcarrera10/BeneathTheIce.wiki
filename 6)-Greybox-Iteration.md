@@ -22,6 +22,12 @@ It may not look like a big difference at first but I did indeed make the hallway
 The map can't be a greybox forever so I went in and added details and props that made the level fit the theme I came up with. I honestly had a hard time trying to come up with things to add since the level is supposed to be encased in ice underground and had to feel like a science lab. To help satisfy the science portion, I made test tubes all around the level in different rooms and varying sizes. One room is made to look like a library where the scientists could study and another room is made to look like a storage room to keep all of the unused equipment. Some architectural details I added were beams to look like they support the upper levels and trimming to help transition changes in texture.
 
 ## Theme Examples
+
+### Main Room
 ![Main Room](https://github.com/dcarrera10/QuakeDeathmatchMap/blob/main/images/mianRoom.jpg)
+
+### Library
 ![Library](https://github.com/dcarrera10/QuakeDeathmatchMap/blob/main/images/Library.jpg)
+
+### Storage Room
 ![Storage Room](https://github.com/dcarrera10/QuakeDeathmatchMap/blob/main/images/storageRoom.jpg)
